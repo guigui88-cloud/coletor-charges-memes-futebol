@@ -58,5 +58,10 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Jefferson_Oliveira_Galvao.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "wiki_url": "https://pt.wikipedia.org/wiki/Jefferson_de_Oliveira_Galv%C3%A3o",
     "fetched_at": "2026-12-11T15:22:16.313927+00:00"
+  },
+  "Marcelo Teixeira": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Marcelo_Teixeira_2024.png/330px-Marcelo_Teixeira_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://en.wikipedia.org/wiki/Marcelo_Teixeira",
+    "fetched_at": "2026-12-11T15:44:41.477055+00:00"
   }
 }
