@@ -78,5 +78,15 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Leila_Pereira_%28cropped%29.jpg/330px-Leila_Pereira_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "wiki_url": "https://pt.wikipedia.org/wiki/Leila_Pereira",
     "fetched_at": "2026-12-12T08:07:18.355062+00:00"
+  },
+  "Erling Haaland": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg/330px-Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Erling_Haaland",
+    "fetched_at": "2026-12-13T01:55:55.085735+00:00"
+  },
+  "Estêvão": {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Estevao_Palmeiras_2025_06_19_Al-Ahly.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Est%C3%AAv%C3%A3o_Willian",
+    "fetched_at": "2026-12-13T01:55:55.092407+00:00"
   }
 }
