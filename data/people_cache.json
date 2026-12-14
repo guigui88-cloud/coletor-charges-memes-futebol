@@ -88,5 +88,25 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Estevao_Palmeiras_2025_06_19_Al-Ahly.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "wiki_url": "https://pt.wikipedia.org/wiki/Est%C3%AAv%C3%A3o_Willian",
     "fetched_at": "2026-12-13T01:55:55.092407+00:00"
+  },
+  "Kylian Mbappé": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kylian_Mbappe_France_v_Senegal_16_June_2026-354_%28cropped%29.jpg/330px-Kylian_Mbappe_France_v_Senegal_16_June_2026-354_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+    "fetched_at": "2026-12-14T01:40:32.649804+00:00"
+  },
+  "Lamine Yamal": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lamine_Yamal_France_v_Spain_7.24.26-142.jpg/330px-Lamine_Yamal_France_v_Spain_7.24.26-142.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Lamine_Yamal",
+    "fetched_at": "2026-12-14T01:40:32.650435+00:00"
+  },
+  "Bruno Guimarães": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_%28cropped%29.jpg/330px-Bruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Bruno_Guimar%C3%A3es",
+    "fetched_at": "2026-12-14T01:40:32.650614+00:00"
+  },
+  "Vinícius Júnior": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/330px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Vin%C3%ADcius_J%C3%BAnior",
+    "fetched_at": "2026-12-14T01:40:32.650763+00:00"
   }
 }
