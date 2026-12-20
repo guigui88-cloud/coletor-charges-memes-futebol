@@ -193,5 +193,15 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Luiz_Eduardo_Baptista.jpg/330px-Luiz_Eduardo_Baptista.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "wiki_url": "https://pt.wikipedia.org/wiki/Luiz_Eduardo_Baptista",
     "fetched_at": "2026-12-19T19:39:06.459649+00:00"
+  },
+  "Matheus Pereira": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Matheus_Pereira.jpg/330px-Matheus_Pereira.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Matheus_Pereira_(futebolista%2C_1996)",
+    "fetched_at": "2026-12-20T15:37:17.698532+00:00"
+  },
+  "Hulk": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Spar-Zen2015_%283%29.jpg/330px-Spar-Zen2015_%283%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Hulk_(futebolista)",
+    "fetched_at": "2026-12-20T15:37:17.701942+00:00"
   }
 }
