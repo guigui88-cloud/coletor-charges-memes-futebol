@@ -203,5 +203,20 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Spar-Zen2015_%283%29.jpg/330px-Spar-Zen2015_%283%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "wiki_url": "https://pt.wikipedia.org/wiki/Hulk_(futebolista)",
     "fetched_at": "2026-12-20T15:37:17.701942+00:00"
+  },
+  "Jude Bellingham": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jude_Bellingham_England_v_Ghana_23_June_2026-061.jpg/330px-Jude_Bellingham_England_v_Ghana_23_June_2026-061.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Jude_Bellingham",
+    "fetched_at": "2026-12-21T01:02:35.061975+00:00"
+  },
+  "Thiago Silva": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2021_FIFA_Club_World_Cup_Final_-_14.jpg_%28non-blurred_version%29_%28Thiago_Silva_em_2021%29.jpg/330px-2021_FIFA_Club_World_Cup_Final_-_14.jpg_%28non-blurred_version%29_%28Thiago_Silva_em_2021%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Thiago_Silva",
+    "fetched_at": "2026-12-21T01:02:35.062452+00:00"
+  },
+  "Luiz Henrique": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Luiz_Henrique_Brazil_V_Morocco_13_June_2026-147.jpg/330px-Luiz_Henrique_Brazil_V_Morocco_13_June_2026-147.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Luiz_Henrique_(futebolista%2C_2001)",
+    "fetched_at": "2026-12-21T01:02:35.063750+00:00"
   }
 }
