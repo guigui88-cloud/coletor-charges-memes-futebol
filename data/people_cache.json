@@ -223,5 +223,15 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dorival_Junior_com_o_Fluminense_em_05_NOVEMBRO_2013_%28cropped%29.jpg/330px-Dorival_Junior_com_o_Fluminense_em_05_NOVEMBRO_2013_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "wiki_url": "https://pt.wikipedia.org/wiki/Dorival_J%C3%BAnior",
     "fetched_at": "2026-12-21T19:44:47.414862+00:00"
+  },
+  "Hansi Flick": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2022_Hansi_Flick_%28cropped%29.jpg/330px-2022_Hansi_Flick_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Hans-Dieter_Flick",
+    "fetched_at": "2026-12-22T17:28:05.278022+00:00"
+  },
+  "Unai Emery": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Unai_Emery_-_Sevilla_%28cropped%29.jpg/330px-Unai_Emery_-_Sevilla_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Unai_Emery",
+    "fetched_at": "2026-12-22T17:28:05.308652+00:00"
   }
 }
