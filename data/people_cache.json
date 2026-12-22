@@ -233,5 +233,10 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Unai_Emery_-_Sevilla_%28cropped%29.jpg/330px-Unai_Emery_-_Sevilla_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "wiki_url": "https://pt.wikipedia.org/wiki/Unai_Emery",
     "fetched_at": "2026-12-22T17:28:05.308652+00:00"
+  },
+  "Cássio": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/C%C3%A1ssio_2022.jpg/330px-C%C3%A1ssio_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/C%C3%A1ssio_(goleiro)",
+    "fetched_at": "2026-12-22T23:45:28.356293+00:00"
   }
 }
