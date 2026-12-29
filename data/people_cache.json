@@ -298,5 +298,10 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cuca_2021.jpg/330px-Cuca_2021.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "wiki_url": "https://pt.wikipedia.org/wiki/Cuca_(treinador_de_futebol)",
     "fetched_at": "2026-12-28T20:42:09.451519+00:00"
+  },
+  "Rodrygo": {
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Rodrygo_2023_%28cropped%29.jpg/330px-Rodrygo_2023_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wiki_url": "https://pt.wikipedia.org/wiki/Rodrygo",
+    "fetched_at": "2026-12-29T04:10:00.729294+00:00"
   }
 }
